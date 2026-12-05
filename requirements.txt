@@ -1,0 +1,18 @@
+# Нейросети и модели
+# torch ставится ОТДЕЛЬНО до этого файла, версия с CUDA (см. PLAN.md, «Как запускать»):
+#   pip install torch --index-url https://download.pytorch.org/whl/cu126
+transformers
+accelerate        # нужен для Trainer в дне 5
+datasets          # скачивание датасета с Hugging Face
+
+# Классическое ML и работа с данными
+scikit-learn      # логистическая регрессия и метрики
+pandas
+matplotlib
+
+# Ноутбуки и визуализация
+jupyter
+bertviz           # интерактивная картинка attention (день 3, по желанию)
+
+# Демо
+gradio
