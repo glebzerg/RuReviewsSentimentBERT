@@ -1,0 +1,6 @@
+Baseline без дообучения BERT: эмбеддинги замороженного DeepPavlov/rubert-base-cased или TF-IDF + логистическая регрессия
+Обучение: train.csv (45000 отзывов), оценка: test.csv (2048 отзывов)
+
+TF-IDF + LogReg        macro F1 = 0.7522   accuracy = 0.7515
+BERT mean + LogReg     macro F1 = 0.7010   accuracy = 0.7007
+BERT CLS + LogReg      macro F1 = 0.6826   accuracy = 0.6836

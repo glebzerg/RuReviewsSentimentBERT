@@ -1,0 +1,14 @@
+{
+  "BERT CLS + LogReg": {
+    "macro_f1": 0.6826,
+    "accuracy": 0.6836
+  },
+  "BERT mean + LogReg": {
+    "macro_f1": 0.701,
+    "accuracy": 0.7007
+  },
+  "TF-IDF + LogReg": {
+    "macro_f1": 0.7522,
+    "accuracy": 0.7515
+  }
+}
