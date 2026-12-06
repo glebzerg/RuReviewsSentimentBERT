@@ -9,6 +9,7 @@ datasets          # скачивание датасета с Hugging Face
 scikit-learn      # логистическая регрессия и метрики
 pandas
 matplotlib
+seaborn           # тепловые карты attention (день 3)
 
 # Ноутбуки и визуализация
 jupyter
