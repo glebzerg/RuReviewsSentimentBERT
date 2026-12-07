@@ -1,0 +1,35 @@
+{
+  "model": "DeepPavlov/rubert-base-cased",
+  "epochs": 3,
+  "best_epoch": 2,
+  "learning_rate": 2e-05,
+  "batch_size": 16,
+  "training_minutes": 34.6,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.5827,
+      "val_accuracy": 0.727,
+      "val_macro_f1": 0.7225,
+      "minutes": 11.5
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.4754,
+      "val_accuracy": 0.7575,
+      "val_macro_f1": 0.7621,
+      "minutes": 11.5
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.3902,
+      "val_accuracy": 0.7439,
+      "val_macro_f1": 0.7471,
+      "minutes": 11.5
+    }
+  ],
+  "test": {
+    "macro_f1": 0.7687,
+    "accuracy": 0.7651
+  }
+}

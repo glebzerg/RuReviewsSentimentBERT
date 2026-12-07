@@ -150,6 +150,12 @@ macro F1: TF-IDF + LogReg **0.752**, BERT mean + LogReg 0.701, BERT CLS + LogReg
 
 **Результат:** своя дообученная модель, лежит на диске.
 
+**Сделано.** Ручной цикл обучения на PyTorch (`Dataset` → `DataLoader` → `train_epoch` →
+`evaluate`), `torch.optim.AdamW`, динамический padding, bf16. 3 эпохи по 11.5 мин.
+Validation F1: 0.723 → **0.762** → 0.747 (переобучение на 3-й эпохе, сохранена 2-я).
+**Test macro F1 = 0.769** (TF-IDF 0.752, замороженный BERT 0.701). Модель в
+`models/rubert-base-sentiment/`, предсказания на test в `results/finetuned_test_predictions.csv`.
+
 ### День 6. Сравнение
 **Вопрос дня:** стоило ли дообучать?
 

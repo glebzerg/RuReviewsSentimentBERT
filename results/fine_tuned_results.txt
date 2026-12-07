@@ -1,0 +1,7 @@
+Модель: DeepPavlov/rubert-base-cased, fine-tuning 3 эпохи, lr=2e-05, batch=16
+Лучшая эпоха (по validation): 2
+Final Validation F1: 0.7621
+Final Validation Accuracy: 0.7575
+Test F1: 0.7687
+Test Accuracy: 0.7651
+Время обучения: 34.6 мин
