@@ -1,0 +1,15 @@
+=== Сравнение моделей ===
+Test: data/test.csv, 2048 отзывов
+
+Fine-tuned Model (DeepPavlov/rubert-base-cased, дообучен 2 эпохи):
+  F1 (macro): 0.7677
+  Accuracy: 0.7642
+  Время инференса: 28.5 мс на отзыв (GPU)
+
+Baseline Model (TF-IDF + LogisticRegression):
+  F1 (macro): 0.7522
+  Accuracy: 0.7515
+  Время инференса: 0.089 мс на отзыв (CPU)
+
+Улучшение F1: 2.07% (+1.6 пункта)
+95% бутстрэп-интервал разницы: от -0.2 до +3.3 пункта
