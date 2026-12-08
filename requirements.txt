@@ -15,5 +15,7 @@ seaborn           # тепловые карты attention (день 3)
 jupyter
 bertviz           # интерактивная картинка attention (день 3, по желанию)
 
-# Демо
-gradio
+# Демо (день 7)
+gradio            # веб-интерфейс app.py
+fastapi           # HTTP API api.py
+uvicorn           # сервер для api.py
